@@ -11,6 +11,8 @@ Upaknee is the City of Boston's current email marketing platform. They were sele
 
 To add or remove someone from a list, email support@upaknee.com. Upaknee is building more optimized list management functionality, but it isn't slated until calendar Q2 of 2018.  
 
+[View a list of all newsletter.](https://www.boston.gov/departments/digital-team/city-boston-email-newsletters)
+
 ## Strategy
 
 There is a general City of Boston email content strategy [outlined here](https://docs.google.com/presentation/d/1rlOybTebsrXAqEhIi5sH2jV4ovZVMDHfGIVKBa-Oewg/edit?usp=sharing). In general, it breaks down into two phases. 
