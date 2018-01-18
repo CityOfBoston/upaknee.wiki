@@ -9,6 +9,8 @@ Email notifications for the City of Boston broadly fall into two categories:
 
 Upaknee is the City of Boston's current email marketing platform. They were selected after conducting an competitive bid process in the summer and fall of 2016. [You can find the RFP here](https://github.com/CityOfBoston/upaknee/blob/master/FINAL%20EV00003360%20Enterprise%20Email%20Marketing%20Solution%20RFP.pdf). Upaknee powers all of our editorial emails. They have some APIs we could use for notifications, but largely we don't use them for that yet. 
 
+To add or remove someone from a list, email support@upaknee.com. Upaknee is building more optimized list management functionality, but it isn't slated until Q2 of 2018.  
+
 ## Strategy
 
 There is a general City of Boston email content strategy [outlined here](https://docs.google.com/presentation/d/1rlOybTebsrXAqEhIi5sH2jV4ovZVMDHfGIVKBa-Oewg/edit?usp=sharing). In general, it breaks down into two phases. 
