@@ -33,7 +33,14 @@ We have a few projects, both content and product (mostly a combination) that hav
 
 This actually breaks down to a number of issues and workflow changes. An HBS student helped conduct research into accessibility best practices, as well as conducting some user testing with a user using a screen reader. [The report on that testing can be found here](https://docs.google.com/document/d/1uc1NYW8fo73dKjvm6JrkpP_YZj7PS_of6bd5scIAEVQ/edit?usp=sharing). That report needs to be expanded upon and broken up into a set of best practice recommendations as well a set of changes to the Upaknee template (making alt text required for images, for example.) 
 
-* Welcome series
-* Notifications Center
-* Revamping transnational emails
-* Upaknee widget for Salesforce
+**Welcome series**
+
+Advanced email marketing shoots for a one-to-one experience. We should be moving towards triggered emails that hit the right people at the right time. A good way to experiment with this is with a welcome series. This is a series of emails that someone receives after signing up for our main email list. We have these set up in Upaknee, but we shouldn't launch them until there a plan to test, measure, and improve. [You can read more about the theory and see the approved copy here.](https://docs.google.com/document/d/1ZQs_oOiS8yZvEQ2EobJjJ4DtxLjUo5TffLuP4FjFy54/edit?usp=sharing)
+
+**Revamping transactional emails**
+
+We have a number of different systems that send email notifications. An HBS fellow did some [initial research about this](https://docs.google.com/document/d/1s_0HxfDgR-LcNyUmvMpEIlYYhep0pVSC-PuI_HrNyk8/edit?usp=sharing) in Winter 2017. Figuring out how we can unify the look and feel of emails, and potentially send them all out of the same system, would be a good future fellow project. Eventually, the goal would be a single place where customers can manage all of their emails, alerts, and notifications from the City.
+
+**Upaknee widget for Salesforce**
+
+Several parts of the city use Salesforce as a database. If we co-develop a Salesforce Appexchange Upaknee widget, it will mean departments can use Salesforce as they system of record, but send through Upaknee. The Department of Neighborhood Development has put in for budget to do this. We could build direct connects more quickly and easily, but syncing two databases is a nightmare. 
