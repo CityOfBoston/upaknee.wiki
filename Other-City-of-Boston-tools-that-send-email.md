@@ -1,6 +1,6 @@
 ## Google Groups
 
-Often called listservs or groups, these are internal groups which contain City of Boston employees. The digital team doesn't manage these groups, but we frequently get requests to add or remove people from groups. Forward these requests to doitservicedesk (at) boston.gov.
+Often called listservs or groups, these are internal groups which contain City of Boston employees. The digital team doesn't manage these groups, but we frequently get requests to add or remove people from groups because "we handle email". Forward these requests to doitservicedesk (at) boston.gov.
 
 ## InvoiceCloud
 
