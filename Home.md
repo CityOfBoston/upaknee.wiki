@@ -24,6 +24,7 @@ As with all strategies, this is subject to change based on new conditions and in
 ## Current Priorities
 
 * [Preference Center Update](https://github.com/CityOfBoston/upaknee/issues/31)
+* Metrolist imports -- Once a week, the Department of Neighborhood Development sends us a list of new subscribers to the Metrolist newsletter. Those subscribers sign up [via a Salesforce widget](https://www.boston.gov/metrolist/subscribe). A future enhancement would be to automate this process. In the meantime, just forward the signups to support (at) upaknee.com.
 
 ## Prioritized Backlog
 
