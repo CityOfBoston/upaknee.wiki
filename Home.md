@@ -1,8 +1,8 @@
 ## Types of email
 
-Email is a bit confusing. It can be called any number of things (List serves, alerts, newsletter, receipts, etc). Email is the medium, and emails can be sent from a number of different source systems. 
+Email is a bit confusing. It can be called any number of things (List serves, alerts, newsletter, receipts, etc). Email is the medium, and different kinds of emails can be sent from a number of different source systems. 
 
-In general, this repo and the digital team is concerned with marketing emails. These are emails send from the city to residents to inform or drive action. These can be editorial, like newsletters, or automatically generated, like receipts or towing alerts. This repo focuses on Upaknee, but you can go here to see information about other city of Boston systems that generate emails. 
+In general, this repo and the digital team is concerned with marketing emails. These are emails send from the city to residents to inform or drive action. These can be editorial, like newsletters, or automatically generated, like receipts or towing alerts. This repo focuses on Upaknee, but you can go here to see information about [other city of Boston systems that](https://github.com/CityOfBoston/upaknee/wiki/Other-City-of-Boston-tools-that-send-email) generate emails. 
 
 ## Technology
 
@@ -21,3 +21,14 @@ Phase 1 - Have a modern tool in place that let's departments send beautiful and 
 Phase 2 - Move departments to create more engaging content that more closely aligns with resident needs. Increase the use of list growth best practices. Increase the capacity of the Digital Team the run complicated marketing journeys, send emails with integrated algorithmic content, and run ongoing optimization tests in conjunction with departments.
 
 As with all strategies, this is subject to change based on new conditions and information. 
+
+## Current Priorities
+
+* [Preference Center Update](https://github.com/CityOfBoston/upaknee/issues/31)
+
+## Prioritized Backlog
+
+Accessibility Updates
+Welcome series
+Notifications Center
+Revamping transnational emails
