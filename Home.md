@@ -39,7 +39,7 @@ Advanced email marketing shoots for a one-to-one experience. We should be moving
 
 **Revamping transactional emails**
 
-We have a number of different systems that send email notifications. An HBS fellow did some [initial research about this](https://docs.google.com/document/d/1s_0HxfDgR-LcNyUmvMpEIlYYhep0pVSC-PuI_HrNyk8/edit?usp=sharing) in Winter 2017. Figuring out how we can unify the look and feel of emails, and potentially send them all out of the same system, would be a good future fellow project. Eventually, the goal would be a single place where customers can manage all of their emails, alerts, and notifications from the City.
+We have a [number of different systems](https://github.com/CityOfBoston/upaknee/wiki/Other-City-of-Boston-tools-that-send-email) that send email notifications. An HBS fellow did some [initial research about this](https://docs.google.com/document/d/1s_0HxfDgR-LcNyUmvMpEIlYYhep0pVSC-PuI_HrNyk8/edit?usp=sharing) in Winter 2017. Figuring out how we can unify the look and feel of emails, and potentially send them all out of the same system, would be a good future fellow project. Eventually, the goal would be a single place where customers can manage all of their emails, alerts, and notifications from the City.
 
 **Upaknee widget for Salesforce**
 
