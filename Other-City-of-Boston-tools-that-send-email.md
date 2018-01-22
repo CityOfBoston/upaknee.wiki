@@ -8,10 +8,16 @@ InvoiceCloud is a billing platform the City uses for [a number of transactions](
 
 Current drafts of the copy for the emails [is located here](https://drive.google.com/drive/folders/0B87NxJc5bqvTVXZlZHBydENheEk?usp=sharing), and was updated in spring 2016.
 
+## CodeRED
+
+CodeRED is the city's emergency alert system. It has a separate list you can [sign up for here](https://www.boston.gov/departments/digital-team/city-boston-alerts-and-notifications#emergency-alerts). In the event of an emergency, the system emails, texts, and calls that last. The Office of Emergency Management (OEM) sends to that list and controls the content. Any requests to add or remove people from the list should be forwarded to them. We can't control the style or layout of the OEM emails. 
+
 ## Others
 
 * No tow
 * Opencounter
 * 311
 * Constant Contact
+* Stripe
+* Active network
 
