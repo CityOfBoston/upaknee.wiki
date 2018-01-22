@@ -27,7 +27,7 @@ As with all strategies, this is subject to change based on new conditions and in
 
 ## Prioritized Backlog
 
-Accessibility Updates
-Welcome series
-Notifications Center
-Revamping transnational emails
+* Accessibility Updates
+* Welcome series
+* Notifications Center
+* Revamping transnational emails
