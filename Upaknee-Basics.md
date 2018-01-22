@@ -8,7 +8,7 @@
 
 ## Tools for admins
 
-** Creating a new list**
+**Creating a new list**
 
 In Upaknee, this is known as a preference. 
 
@@ -17,6 +17,6 @@ In Upaknee, this is known as a preference.
 3. Create a corresponding folder for creating campaigns. This can be done in the Upaknee admin interface in the "campaigns" tab. 
 4. In the "settings" tab, give the appropriate users permissions to manage the preferences and folders. (settings->Users->(mouse over user)->edit permissions)
 
-** Adding or removing someone from a preference **
+**Adding or removing someone from a preference**
 
 Currently, there are no admin tools to do this. Email all requests to support (at) upaknee.com. If you are sending a spreadsheet of names to add, you'll need to potentially run a re-engagement (see Step 2 of creating a list). Also, make sure the data is structure fname, lname, zip. Other fields can be added. 
