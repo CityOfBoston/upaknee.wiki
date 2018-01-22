@@ -2,7 +2,7 @@
 
 Email is a bit confusing. It can be called any number of things (List serves, alerts, newsletter, receipts, etc). Email is the medium, and emails can be sent from a number of different source systems. 
 
-In general, this repo and the digital team is concerned with marketing emails. These are emails send from the city to residents to inform or drive action. These can be editorial, like newsletters, or automatically generated, like receipts or towing alerts. This repo focuses on Upaknee, but you can go here to see information about other email platforms. 
+In general, this repo and the digital team is concerned with marketing emails. These are emails send from the city to residents to inform or drive action. These can be editorial, like newsletters, or automatically generated, like receipts or towing alerts. This repo focuses on Upaknee, but you can go here to see information about other city of Boston systems that generate emails. 
 
 ## Technology
 
