@@ -17,7 +17,7 @@ To add or remove someone from a list, email support@upaknee.com. Upaknee is buil
 There is a general City of Boston email content strategy [outlined here](https://docs.google.com/presentation/d/1rlOybTebsrXAqEhIi5sH2jV4ovZVMDHfGIVKBa-Oewg/edit?usp=sharing). In general, it breaks down into two phases. 
 
 * **Phase 1** - Have a modern tool in place that let's departments send beautiful and mobile-optimized emails, track basic stats, and allows users to sign up and manage their preferences. This is largely done.
-* * Phase 2 - Move departments to create more engaging content that more closely aligns with resident needs. Increase the use of list growth best practices. Increase the capacity of the Digital Team the run complicated marketing journeys, send emails with integrated algorithmic content, and run ongoing optimization tests in conjunction with departments.
+* **Phase 2** - Move departments to create more engaging content that more closely aligns with resident needs. Increase the use of list growth best practices. Increase the capacity of the Digital Team the run complicated marketing journeys, send emails with integrated algorithmic content, and run ongoing optimization tests in conjunction with departments.
 
 As with all strategies, this is subject to change based on new conditions and information. 
 
