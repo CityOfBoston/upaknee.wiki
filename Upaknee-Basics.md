@@ -1,13 +1,22 @@
-### How to log in
+## Tools for writers
 
-Go to [boston.upaknee.com](boston.upaknee.com), login with your account. If you don't have an account, email digital@boston.gov. 
+* **How to log in** - Go to [boston.upaknee.com](boston.upaknee.com), login with your account. If you don't have an account, email digital@boston.gov. 
 
-### Writing a compelling email
-
-In general, shorter is better. After that, follow the City of Boston [writing guidelines](https://www.boston.gov/departments/digital-team/city-boston-writing-guide).
+* **Writing a compelling email** - In general, shorter is better. After that, follow the City of Boston [writing guidelines](https://www.boston.gov/departments/digital-team/city-boston-writing-guide).
  
-### Image sizing and layout
+* **Image sizing and layout** - Layout examples and image sizes are located in the [City of Boston brand guidelines](https://www.boston.gov/sites/default/files/document-file-01-2018/upaknee_size_and_layouts.pdf).
 
-Layout examples and image sizes are located in the [City of Boston brand guidelines](https://www.boston.gov/sites/default/files/document-file-01-2018/upaknee_size_and_layouts.pdf).
+## Tools for admins
 
- 
+** Creating a new list**
+
+In Upaknee, this is known as a preference. 
+
+1. Email support (at) upaknee.com with the following information: Preference name, preference description (10-15 words explaining what the preference is that will go in the subscription center), icon for the preference (usually the department icon), and address for the preference (this is the office address, if unsure default to City Hall). 
+2. Get a copy of the list. Send it to Upaknee for a re-engagement. A re-engagement is where we email all the members of a new list with a one-time opt-in message. If they opt in, they are on the list. If they don't response, we filter them out.
+3. Create a corresponding folder for creating campaigns. This can be done in the Upaknee admin interface in the "campaigns" tab. 
+4. In the "settings" tab, give the appropriate users permissions to manage the preferences and folders. (settings->Users->(mouse over user)->edit permissions)
+
+** Adding or removing someone from a preference **
+
+Currently, there are no admin tools to do this. Email all requests to support (at) upaknee.com. If you are sending a spreadsheet of names to add, you'll need to potentially run a re-engagement (see Step 2 of creating a list). Also, make sure the data is structure fname, lname, zip. Other fields can be added. 
