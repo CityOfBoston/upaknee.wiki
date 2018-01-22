@@ -27,7 +27,13 @@ As with all strategies, this is subject to change based on new conditions and in
 
 ## Prioritized Backlog
 
-* Accessibility Updates
+We have a few projects, both content and product (mostly a combination) that have been identified as potential feature or content improvements. 
+
+**Accessibility Updates**
+
+This actually breaks down to a number of issues and workflow changes. An HBS student helped conduct research into accessibility best practices, as well as conducting some user testing with a user using a screen reader. [The report on that testing can be found here](https://docs.google.com/document/d/1uc1NYW8fo73dKjvm6JrkpP_YZj7PS_of6bd5scIAEVQ/edit?usp=sharing). That report needs to be expanded upon and broken up into a set of best practice recommendations as well a set of changes to the Upaknee template (making alt text required for images, for example.) 
+
 * Welcome series
 * Notifications Center
 * Revamping transnational emails
+* Upaknee widget for Salesforce
