@@ -13,10 +13,10 @@
 In Upaknee, this is known as a preference. 
 
 1. Email support (at) upaknee.com with the following information: 
-* * Preference name, 
-* * preference description (10-15 words explaining what the preference is that will go in the subscription center), 
-* * icon for the preference (usually the department icon), and 
-* * address for the preference (this is the office address, if unsure default to City Hall). 
+* Preference name, 
+* preference description (10-15 words explaining what the preference is that will go in the subscription center), 
+* icon for the preference (usually the department icon), and 
+* address for the preference (this is the office address, if unsure default to City Hall). 
 2. Get a copy of the list. Send it to Upaknee for a re-engagement. A re-engagement is where we email all the members of a new list with a one-time opt-in message. If they opt in, they are on the list. If they don't response, we filter them out.
 3. Create a corresponding folder for creating campaigns. This can be done in the Upaknee admin interface in the "campaigns" tab. 
 4. In the "settings" tab, give the appropriate users permissions to manage the preferences and folders. (settings->Users->(mouse over user)->edit permissions)
