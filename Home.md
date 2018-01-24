@@ -6,7 +6,7 @@ In general, this repository and the digital team is concerned with 'marketing' e
 
 ## Technology
 
-Upaknee is the City of Boston's main email marketing platform. Upaknee replaced Lyris after a competitive bid process in the summer and fall of 2016. [You can find the RFP here](https://github.com/CityOfBoston/upaknee/blob/master/FINAL%20EV00003360%20Enterprise%20Email%20Marketing%20Solution%20RFP.pdf). Upaknee is currently used for all of our newsletters. 
+Upaknee is the City of Boston's main email marketing platform. Upaknee replaced Lyris after a competitive bid process in the summer and fall of 2016. [View a copy of the RFP](https://github.com/CityOfBoston/upaknee/blob/master/FINAL%20EV00003360%20Enterprise%20Email%20Marketing%20Solution%20RFP.pdf). Upaknee is currently used for all newsletters. 
 
 To add or remove someone from a list, email support (at) upaknee.com. Upaknee is building more optimized list management functionality, but it isn't slated until calendar Q1-2 of 2018.  
 
