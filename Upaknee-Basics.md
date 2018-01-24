@@ -17,10 +17,15 @@ In Upaknee, this is known as a preference.
 1. Email support (at) upaknee.com with the following information: 
 * Preference name, 
 * preference description (10-15 words explaining what the preference is that will go in the subscription center), 
-* icon for the preference (usually the department icon), and 
+* icon for the preference (usually the department icon), 
 * address for the preference (this is the office address, if unsure default to City Hall). 
+* Category 1 - This should be the department the list is under. Most departments should already be in the system, so check.
+* Category 2 - This is the category the preference appears in inside the preference center. If unsure, default to the department name. 
+ 
 2. Get a copy of the list. Send it to Upaknee for a re-engagement (see Re-engagement below). 
+
 3. Create a corresponding folder for creating campaigns. This can be done in the Upaknee admin interface in the "campaigns" tab. 
+
 4. In the "settings" tab, give the appropriate users permissions to manage the preferences and folders. (settings->Users->(mouse over user)->edit permissions)
 
 **Adding or removing someone from a preference**
