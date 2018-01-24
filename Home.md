@@ -24,7 +24,7 @@ As with all strategies, this is subject to change based on new conditions and in
 ## Current Priorities
 
 * [Preference Center Update](https://github.com/CityOfBoston/upaknee/issues/31)
-* Metrolist imports -- Once a week, the Department of Neighborhood Development sends us a list of new subscribers to the Metrolist newsletter. Those subscribers sign up [via a Salesforce widget](https://www.boston.gov/metrolist/subscribe). A future enhancement would be to automate this process. In the meantime, just forward the signups to support (at) upaknee.com.
+* Metrolist imports: Once a week, the Department of Neighborhood Development sends us a list of new subscribers to the Metrolist newsletter. Those subscribers sign up [via a Salesforce widget](https://www.boston.gov/metrolist/subscribe). A future enhancement would be to automate this process. In the meantime, just forward the signups to support (at) upaknee.com.
 
 ## Prioritized Backlog
 
@@ -32,7 +32,7 @@ We have a few projects, both content and product (mostly a combination) that hav
 
 **Accessibility Updates**
 
-This actually breaks down to a number of issues and workflow changes. An HBS student helped conduct research into accessibility best practices, as well as conducting some user testing with a user using a screen reader. [The report on that testing can be found here](https://docs.google.com/document/d/1uc1NYW8fo73dKjvm6JrkpP_YZj7PS_of6bd5scIAEVQ/edit?usp=sharing). That report needs to be expanded upon and broken up into a set of best practice recommendations as well a set of changes to the Upaknee template (making alt text required for images, for example.) 
+This actually breaks down to a number of issues and workflow changes. A Harvard Business School student helped conduct research into accessibility best practices, as well as conducting some user testing with a user using a screen reader. [The report on that testing can be found here](https://docs.google.com/document/d/1uc1NYW8fo73dKjvm6JrkpP_YZj7PS_of6bd5scIAEVQ/edit?usp=sharing). That report needs to be expanded upon and broken up into a set of best practice recommendations as well a set of changes to the Upaknee template (making alt text required for images, for example.) 
 
 **Welcome series**
 
