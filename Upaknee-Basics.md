@@ -6,6 +6,8 @@
  
 * **Image sizing and layout** - Layout examples and image sizes are located in the [City of Boston brand guidelines](https://www.boston.gov/sites/default/files/document-file-01-2018/upaknee_size_and_layouts.pdf).
 
+* **Managing replies** - I recommend creating a google group to handle replies rather than individual or existing group emails. Marketing emails generate a bunch of replies and out-of-office notifications. We created the group newsletters@boston.gov to use for Citywide emails. The DoIT service desk can help add or remove people from that group. 
+
 ## Tools for admins
 
 **Creating a new list**
