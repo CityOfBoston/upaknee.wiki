@@ -1,4 +1,4 @@
-Upaknee is a SaaS product, but uses several City of Boston servers. 
+Upaknee is a SaaS product, but uses several City of Boston subdomains to provide a cohesive user experience. 
 
 **newsletters.boston.gov**
 
