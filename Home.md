@@ -2,11 +2,11 @@
 
 Emailing from the City can be confusing. It can be called any number of things (List serves, alerts, newsletter, receipts, etc). Email is the medium, and different kinds of emails can be sent from a number of different source systems. 
 
-In general, this repo and the digital team is concerned with 'marketing' emails. These are emails sent from the City to residents to inform or drive action. These can be editorial, such as newsletters, or automatically generated, like receipts or towing alerts. This repo focuses on Upaknee, but you can go here to see information about [other city of Boston systems that](https://github.com/CityOfBoston/upaknee/wiki/Other-City-of-Boston-tools-that-send-email) generate emails. 
+In general, this repository and the digital team is concerned with 'marketing' emails. These are emails sent from the City to residents to inform or drive action. These can be editorial, such as newsletters, or automatically generated, like receipts or towing alerts. This repository focuses on Upaknee, but you can go here to see information about [other city of Boston systems that](https://github.com/CityOfBoston/upaknee/wiki/Other-City-of-Boston-tools-that-send-email) generate emails. 
 
 ## Technology
 
-Upaknee is the City of Boston's main email marketing platform. Upaknee replaced Lyris (the old platform) after a competitive bid process in the summer and fall of 2016. [You can find the RFP here](https://github.com/CityOfBoston/upaknee/blob/master/FINAL%20EV00003360%20Enterprise%20Email%20Marketing%20Solution%20RFP.pdf). Upaknee is currently used for all of our newsletters. 
+Upaknee is the City of Boston's main email marketing platform. Upaknee replaced Lyris after a competitive bid process in the summer and fall of 2016. [You can find the RFP here](https://github.com/CityOfBoston/upaknee/blob/master/FINAL%20EV00003360%20Enterprise%20Email%20Marketing%20Solution%20RFP.pdf). Upaknee is currently used for all of our newsletters. 
 
 To add or remove someone from a list, email support (at) upaknee.com. Upaknee is building more optimized list management functionality, but it isn't slated until calendar Q1-2 of 2018.  
 
