@@ -23,6 +23,8 @@ As with all strategies, this is subject to change based on new conditions and in
 
 ## In Active Development
 
+Upaknee handles most of the development. They have a standard feature/bug pipeline. We can pay them more to prioritize things, which can be negotiated on a case-by-case basis.
+
 * [Preference Center Update](https://github.com/CityOfBoston/upaknee/issues/31)
 
 ## Currently Supporting
