@@ -21,10 +21,13 @@ There is a general City of Boston email content strategy [outlined here](https:/
 
 As with all strategies, this is subject to change based on new conditions and information. 
 
-## Current Priorities
+## In Active Development
 
 * [Preference Center Update](https://github.com/CityOfBoston/upaknee/issues/31)
-* Metrolist imports: Once a week, the Department of Neighborhood Development sends us a list of new subscribers to the Metrolist newsletter. Those subscribers sign up [via a Salesforce widget](https://www.boston.gov/metrolist/subscribe). A future enhancement would be to automate this process. In the meantime, just forward the signups to support (at) upaknee.com.
+
+## Currently Supporting
+
+* Metrolist imports: Once a week, the Department of Neighborhood Development sends us a list of new subscribers to the Metrolist newsletter. Those subscribers sign up [via a Salesforce widget](https://www.boston.gov/metrolist/subscribe) and need to be exported into Upaknee (into the Metrolist preference) so they can be mailed to. 
 
 ## Prioritized Backlog
 
@@ -44,4 +47,4 @@ We have a [number of different systems](https://github.com/CityOfBoston/upaknee/
 
 **Upaknee widget for Salesforce**
 
-Several parts of the city use Salesforce as a database. If we co-develop a Salesforce Appexchange Upaknee widget, it will mean departments can use Salesforce as they system of record, but send through Upaknee. The Department of Neighborhood Development has put in for budget to do this. We could build direct connects more quickly and easily, but syncing two databases is a nightmare. 
+Several parts of the city use Salesforce as a database (Metrolist being the largest example). If we co-develop a Salesforce Appexchange Upaknee widget, it will mean departments can use Salesforce as they system of record, but send through Upaknee. It will also mean we no longer have to do manual reconciliation. The Department of Neighborhood Development has put in for budget to do this. We could build direct connects more quickly and easily, but syncing two databases is a nightmare. 
