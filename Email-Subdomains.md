@@ -6,4 +6,4 @@ This is the subdomain used for the preference center (sometimes called the subsc
 
 **hello.boston.gov**
 
-This is the subdomain used for specifically sending email. Email.boston.gov and newsletters.boston.gov were taken (newsletter is a bit too confusing). This domain shouldn't usually be seen, as the email client can spoof an @boston.gov email address. However, a user may be exposed to it.
+This is the subdomain used for specifically sending email. Email.boston.gov and newsletters.boston.gov were taken (newsletter is a bit too confusing). This domain shouldn't usually be seen, as the email client can spoof an @boston.gov email address. However, a user may be exposed to it. 
