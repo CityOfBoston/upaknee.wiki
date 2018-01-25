@@ -29,6 +29,7 @@ Upaknee handles most of the development. They have a standard feature/bug pipeli
 
 ## Currently Supporting
 
+* Library template: The Boston Public Library wants to move onto Upaknee. They have a large list (and this is scoped in our budget). Currently, Upaknee is building them a custom template in their brand for which they are paying separately. We're advising on best practices, and will help with their import when the time comes.  
 * Metrolist imports: Once a week, the Department of Neighborhood Development sends us a list of new subscribers to the Metrolist newsletter. Those subscribers sign up [via a Salesforce widget](https://www.boston.gov/metrolist/subscribe) and need to be exported into Upaknee (into the Metrolist preference) so they can be mailed to. 
 
 ## Prioritized Backlog
@@ -45,7 +46,7 @@ Advanced email marketing shoots for a one-to-one experience. We should be moving
 
 **Revamping transactional emails**
 
-We have a [number of different systems](https://github.com/CityOfBoston/upaknee/wiki/Other-City-of-Boston-tools-that-send-email) that send email notifications. A Harvard Business School student and Digital Team fellow did [initial research about this](https://docs.google.com/document/d/1s_0HxfDgR-LcNyUmvMpEIlYYhep0pVSC-PuI_HrNyk8/edit?usp=sharing) in Winter 2017. Figuring out how we can unify the look and feel of emails, and potentially send them all out of the same system, would be a good future project. Eventually, the goal would be a single place where customers can manage all of their emails, alerts, and notifications from the City.
+We have a [number of different systems](https://github.com/CityOfBoston/upaknee/wiki/Other-City-of-Boston-tools-that-send-email) that send email notifications. A Harvard Business School student and Digital Team fellow did [initial research about this](https://docs.google.com/document/d/1s_0HxfDgR-LcNyUmvMpEIlYYhep0pVSC-PuI_HrNyk8/edit?usp=sharing) in Winter 2017. Figuring out how we can unify the look and feel of emails, and potentially send them all out of the same system, would be a good future fellow project. Eventually, the goal would be a single place where customers can manage all of their emails, alerts, and notifications from the City.
 
 **Upaknee widget for Salesforce**
 
