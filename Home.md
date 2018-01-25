@@ -23,7 +23,7 @@ As with all strategies, this is subject to change based on new conditions and in
 
 ## In Active Development
 
-Upaknee handles most of the development. They have a standard feature/bug pipeline. We can pay them more to prioritize things, which can be negotiated on a case-by-case basis.
+Upaknee handles most of the development. They have a standard feature/bug pipeline. We can pay them more to prioritize things, which can be negotiated on a case-by-case basis. Things built using the Upaknee API, like boston.gov email signup forms, are built by our team and live in the boston.gov repo.
 
 * [Preference Center Update](https://github.com/CityOfBoston/upaknee/issues/31)
 
@@ -37,7 +37,7 @@ We have a few projects, both content and product (mostly a combination) that hav
 
 **Accessibility Updates**
 
-This actually breaks down to a number of issues and workflow changes. A Harvard Business School student and Digital Team fellow helped conduct research into accessibility best practices and did user testing with a user using a screen reader. [The report on that testing can be found here](https://docs.google.com/document/d/1uc1NYW8fo73dKjvm6JrkpP_YZj7PS_of6bd5scIAEVQ/edit?usp=sharing). That report needs to be expanded upon and broken up into a set of best practice recommendations as well a set of changes to the Upaknee template (making alt text required for images, for example.) 
+This actually breaks down to a number of issues and workflow changes. A Harvard Business School student and Digital Team fellow helped conduct research into accessibility best practices and did user testing with a user using a screen reader. [The report on that testing can be found here](https://docs.google.com/document/d/1aZRLQYledmqr8qTX-yOKqHLUFZ4SBmYXlr7OmDyDZYE/edit?usp=sharing). That report needs to be expanded upon and broken up into a set of best practice recommendations as well a set of changes to the Upaknee template (making alt text required for images, for example.) 
 
 **Welcome series**
 
