@@ -12,6 +12,8 @@ Current drafts of the copy for the emails [is located here](https://drive.google
 
 CodeRED is the city's emergency alert system. It has a separate list you can [sign up for here](https://www.boston.gov/departments/digital-team/city-boston-alerts-and-notifications#emergency-alerts). In the event of an emergency, the system emails, texts, and calls that last. The Office of Emergency Management (OEM) sends to that list and controls the content. Any requests to add or remove people from the list should be forwarded to them. We can't control the style or layout of the OEM emails. 
 
+The digital team built a new signup form for OEM to create a better signup flow. The contact for Onsolve, the company that runs CodeRED is Jessica.Hinchy (at) onsolve.com.
+
 ## Others
 
 * No tow
