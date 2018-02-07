@@ -30,7 +30,7 @@ Upaknee handles most of the development. They have a standard feature/bug pipeli
 ## Currently Supporting
 
 * Library template: The Boston Public Library wants to move onto Upaknee. They have a large list (and this is scoped in our budget). Currently, Upaknee is building them a custom template in their brand for which they are paying separately. We're advising on best practices, and will help with their import when the time comes.  
-* Metrolist imports: Once a week, the Department of Neighborhood Development sends us a list of new subscribers to the Metrolist newsletter. Those subscribers sign up [via a Salesforce widget](https://www.boston.gov/metrolist/subscribe) and need to be exported into Upaknee (into the Metrolist preference) so they can be mailed to. 
+* Metrolist imports: Once a week, the Department of Neighborhood Development sends us a list of new subscribers to the Metrolist newsletter. Those subscribers sign up [via a Salesforce widget](https://www.boston.gov/metrolist/subscribe) and need to be exported into Upaknee (into the Metrolist preference) so they can be mailed to. We had been directly importing those subscribers, but that triggered a spam trap. We've been running those lists through a reengagement as we try to figure out a better solution. 
 
 ## Prioritized Backlog
 
